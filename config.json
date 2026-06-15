@@ -1,0 +1,58 @@
+{
+    "_petunjuk": "Pengaturan bot — edit nilai sesuai kebutuhan, jangan ubah nama field.",
+
+    "jumlah_swap": 10000,
+    "_jumlah_swap": "Berapa kali putaran swap (1 putaran = CC -> USDCx -> CETH -> CC).",
+
+    "jeda_antar_swap_detik": {
+        "minimal": 60,
+        "maksimal": 120,
+        "_keterangan": "Jeda acak antar putaran swap (detik). Bot akan tidur antara 'minimal'-'maksimal' detik."
+    },
+
+    "jeda_start_antar_akun_detik": {
+        "minimal": 20,
+        "maksimal": 60,
+        "_keterangan": "Jeda acak saat memulai tiap akun supaya tidak start berbarengan."
+    },
+
+    "swap_minimum_cc": {
+        "tambahan_cc": 1.5,
+        "fallback_jika_api_gagal": 27,
+        "_keterangan": "Bot mengambil minimum swap dari API lalu menambah 'tambahan_cc'. Jika API gagal, pakai 'fallback_jika_api_gagal'."
+    },
+
+    "menunggu_saldo_cc_dibawah": 27,
+    "_menunggu_saldo_cc_dibawah": "Kalau setelah bulk-back CC <= angka ini, bot akan menunggu saldo masuk.",
+
+    "berhenti_jika_reward_cc_tercapai": 140,
+    "_berhenti_jika_reward_cc_tercapai": "Hentikan swap kalau saldo CC sudah >= angka ini (anggap reward sudah turun).",
+
+    "rate_limit": {
+        "tunggu_pertama_menit": 15,
+        "tunggu_lanjutan_detik": [120, 180, 240],
+        "_keterangan": "Saat kena rate limit (429): hit pertama tunggu N menit, hit berikutnya tunggu sesuai 'tunggu_lanjutan_detik' (detik)."
+    },
+
+    "tampilan": {
+        "max_log_baris": 40,
+        "_keterangan": "Jumlah baris log yang ditampilkan di panel kanan."
+    },
+
+    "telegram": {
+        "aktif": true,
+        "bot_token": "ISI bot Token",
+        "interval_menit": 60,
+        "nama_vps": "VPS 1",
+        "notif_per_swap": true,
+        "penerima": [
+            {
+                "chat_id": "isi ID",
+                "nama": "Areka",
+                "akun_dari": 1,
+                "akun_sampai": 15
+            }
+        ],
+        "_keterangan": "Notifikasi Telegram per grup. Tiap penerima hanya dapat notif untuk akun dalam range 'akun_dari'-'akun_sampai'. 'notif_per_swap' = true kirim notif tiap swap berhasil."
+    }
+}
